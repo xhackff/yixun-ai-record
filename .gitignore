@@ -33,6 +33,7 @@ spark.json
 release/
 delivery/
 *.apk
+!release/*.apk
 *.exe
 *.msi
 *.zip
