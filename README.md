@@ -24,7 +24,7 @@
 - `一寻爱记录-安卓安装与使用教程.md`
 - `一寻爱记录-Windows安装与使用教程.md`
 
-安装包通过单独的交付压缩包分发；源码仓库默认不提交 APK、EXE、ZIP 等大体积二进制产物。需要自行构建时可参考下方命令。Android 包当前使用 Debug 签名；若要长期通过同一签名升级，请在本地配置自己的 Release Keystore，不要把密钥提交到公开仓库。
+转发交付压缩包包含 Android APK、Windows EXE 和两份平台教程。GitHub Releases 只发布 Android APK，建议在电脑上下载后再传到手机；不建议在手机浏览器中直接下载安装包。源码仓库默认不提交 APK、EXE、ZIP 等大体积二进制产物。需要自行构建时可参考下方命令。Android 包当前使用 Debug 签名；若要长期通过同一签名升级，请在本地配置自己的 Release Keystore，不要把密钥提交到公开仓库。
 
 ## 本地开发
 
