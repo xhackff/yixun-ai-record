@@ -1,0 +1,8 @@
+{
+  "appId": "com.yixun.ai.record",
+  "appName": "一寻爱记录",
+  "webDir": "dist/static",
+  "android": {
+    "allowMixedContent": false
+  }
+}

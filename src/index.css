@@ -1,0 +1,37 @@
+@import url('https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;800&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./tailwind-theme.css";
+@import "./typography.css";
+
+body {
+  background-image:
+    radial-gradient(circle at 12% -4%, rgba(244, 194, 214, 0.42), transparent 30rem),
+    radial-gradient(circle at 96% 4%, rgba(218, 205, 246, 0.42), transparent 28rem),
+    radial-gradient(circle at 50% 100%, rgba(255, 224, 205, 0.28), transparent 32rem);
+  background-attachment: fixed;
+}
+
+button:not(:disabled),
+a[role="button"] {
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+}
+
+button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button:not(:disabled),
+  a[role="button"] {
+    transition: none;
+  }
+  button:not(:disabled):active {
+    transform: none;
+  }
+}
